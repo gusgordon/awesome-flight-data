@@ -1,8 +1,8 @@
 # Awesome Flight Data [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-A careful list of APIs for flight prices, booking links, ticketing, flight status, tracking, schedules, and adjacent travel inventory.
+Flight APIs for finding fares, booking tickets, tracking aircraft and checking schedules. If you’re building an app, [start with what it needs to do](#choosing-an-api-by-use-case).
 
-Maintained by Gus Gordon, founder of Ignav. The flight search, partner access and award API updates were checked against public sources on December 28, 2026. Other entries date to June 2026. Verify rates and permissions with each provider.
+I run Ignav, one of the APIs below. Entries for flight search, partner access and award flights were updated December 28, 2026. The rest are from June 2026.
 
 ## Contents
 
@@ -25,7 +25,7 @@ Maintained by Gus Gordon, founder of Ignav. The flight search, partner access an
 | [FlightLabs](https://www.goflightlabs.com/) | Status/tracking, schedules, routes, airport data, advertised flight prices | Self-serve | Public site lists a 7-day/50-request trial and paid plans starting at Starter tier | Broad aviation-data API with a price endpoint; verify fare coverage for your markets. |
 | [aviationstack](https://aviationstack.com/pricing) | Status/tracking, historical flights, schedules, routes, airport/airline data | Self-serve | Free plan available; commercial and advanced features require paid plans | Better fit for flight status and aviation reference data than fare shopping. |
 | [Travelpayouts / Aviasales Data API](https://travelpayouts.github.io/slate/) | Cached prices, popular destinations, route trends | Affiliate registration and token | [Data API terms](https://support.travelpayouts.com/hc/en-us/articles/203956163-Aviasales-Data-API) | Prices come from earlier searches. Live search has separate access requirements. |
-| [RapidAPI flight data APIs](https://rapidapi.com/collection/flight-data-apis) | Marketplace entries for fare search, status, schedules, and scrapers | Public-ish marketplace | Varies by provider | Treat third-party scraper listings carefully: uptime, provenance, rights, and source-site ToS vary. |
+| [RapidAPI flight data APIs](https://rapidapi.com/collection/flight-data-apis) | Fare search, status, schedules and scrapers | Marketplace | Varies by provider | Check the rate limits on the specific listing. |
 | [FlightAware AeroAPI](https://www.flightaware.com/commercial/aeroapi) | Flight status, tracking, historical tracks, alerts, predictive data | Self-serve tiers plus commercial terms | Personal has no monthly minimum and limited free monthly credit; Standard/Premium list monthly minimums plus per-query fees | Mature operational tracking API; not a fare-search or ticketing API. |
 | [AeroDataBox](https://aerodatabox.com/) | Flight status, schedules, airport displays, historical and aircraft data | Marketplace subscriptions | [API.Market from $7.50, RapidAPI from $8 per month](https://aerodatabox.com/pricing/) | Check credit usage by endpoint and the separate cost of licensing derived data. |
 | [AirLabs](https://airlabs.co/) | Live flight data, schedules, routes, airports, airlines, IATA/ICAO data | Self-serve | Free and paid plans are advertised; check current plan limits before purchase | Lightweight aviation data hub, not a booking or ticketing system. |
@@ -73,7 +73,7 @@ Maintained by Gus Gordon, founder of Ignav. The flight search, partner access an
 
 ## Contributing
 
-Factual PRs are welcome. Please cite official, current sources where possible; use conservative wording when access, pricing, or status is unclear. Keep entries concise, avoid affiliate spam and referral links, and do not add unverifiable pricing.
+PRs are welcome. Please link to the provider’s docs or pricing page so I can check the details. Leave out affiliate links.
 
 ## License
 
